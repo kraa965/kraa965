@@ -167,7 +167,10 @@ def build_svg(repos, language_repos, language_bytes, total_stars, total_forks):
             f'<text x="{x+18}" y="{y}" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">{esc(lang)}</text>',
             f'<text x="{x+480}" y="{y}" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">{pct:.1f}%</text>',
         ])
-    foot_y = height - 24
+    legend_rows = (min(len(languages), 12) + 1) // 2
+    foot_y = legend_y + legend_rows * 25 + 35
+    height = max(height, foot_y + 35)
+    parts[0] = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">' 
     parts.extend([
         f'<text x="42" y="{foot_y}" fill="#71899D" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated {time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())} · Forks excluded · Archived repositories included · Multi-language repos counted in each language</text>',
         '</svg>',
