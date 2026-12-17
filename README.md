@@ -137,7 +137,6 @@ A selection of repositories from my GitHub. Each project is linked to its source
 
 <sub>Repository Count shows how many projects use each programming language. Code Composition displays each language's share of the total code volume. Portfolio Overview summarizes repositories, stars, forks and detected languages.</sub>
 
-
 ## CONTRIBUTION ACTIVITY
 
 <div align="center">
