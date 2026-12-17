@@ -1,18 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D2D"/><stop offset="1" stop-color="#07111D"/></linearGradient></defs>
-<rect width="1120" height="510" rx="20" fill="url(#bg)" stroke="#29465D"/>
-<text x="42" y="48" fill="#4DDCF7" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">WOLF 965 / ENGINEERING ANALYTICS</text>
-<text x="42" y="91" fill="#F1F7FB" font-family="Arial,sans-serif" font-size="29" font-weight="700">YOUR CODEBASE, BY THE NUMBERS</text>
-<text x="42" y="119" fill="#8FA8BC" font-family="Arial,sans-serif" font-size="13">Original public repositories · GitHub Languages API · automatically refreshed</text>
-<g fill="#10283A" stroke="#29465D">
-<rect x="42" y="148" width="244" height="84" rx="13"/><rect x="302" y="148" width="244" height="84" rx="13"/><rect x="562" y="148" width="244" height="84" rx="13"/><rect x="822" y="148" width="244" height="84" rx="13"/>
-</g>
-<g fill="#8FA8BC" font-family="Arial,sans-serif" font-size="10">
-<text x="59" y="178">OWN REPOSITORIES</text><text x="319" y="178">STARS EARNED</text><text x="579" y="178">FORKS</text><text x="839" y="178">LANGUAGES FOUND</text>
-</g>
-<text x="42" y="282" fill="#F1F7FB" font-family="Arial,sans-serif" font-size="19" font-weight="700">LANGUAGES ACROSS REPOSITORIES</text>
-<text x="42" y="304" fill="#8FA8BC" font-family="Arial,sans-serif" font-size="11">How many of your repositories contain each language</text>
-<g fill="#1B3448"><rect x="220" y="333" width="650" height="12" rx="6"/><rect x="220" y="376" width="650" height="12" rx="6"/><rect x="220" y="419" width="650" height="12" rx="6"/></g>
-<g fill="#8FA8BC" font-family="Arial,sans-serif" font-size="13"><text x="42" y="347">Python</text><text x="42" y="390">TypeScript</text><text x="42" y="433">JavaScript</text></g>
-<text x="42" y="480" fill="#4DDCF7" font-family="Arial,sans-serif" font-size="13">Run Actions → Profile Repository Dashboard → Run workflow</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="940" viewBox="0 0 1120 940">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D2D"/><stop offset="1" stop-color="#07111D"/></linearGradient><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DBDEB"/><stop offset="1" stop-color="#43E0BD"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="1120" height="940" rx="20" fill="url(#bg)" stroke="#29465D"/>
+<circle cx="1050" cy="35" r="95" fill="#1D7994" opacity=".12" filter="url(#soft)"/>
+<text x="42" y="48" fill="#4DDCF7" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">WOLF 965 / ENGINEERING ANALYTICS</text>
+<text x="42" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">YOUR CODEBASE, BY THE NUMBERS</text>
+<text x="42" y="119" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="13">Original public repositories · GitHub Languages API · automatically refreshed</text>
+<rect x="42" y="148" width="244" height="84" rx="13" fill="#10283A" stroke="#29465D"/>
+<text x="59" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">OWN REPOSITORIES</text>
+<text x="59" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">90</text>
+<rect x="302" y="148" width="244" height="84" rx="13" fill="#10283A" stroke="#29465D"/>
+<text x="319" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">STARS EARNED</text>
+<text x="319" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">0</text>
+<rect x="562" y="148" width="244" height="84" rx="13" fill="#10283A" stroke="#29465D"/>
+<text x="579" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">FORKS</text>
+<text x="579" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">0</text>
+<rect x="822" y="148" width="244" height="84" rx="13" fill="#10283A" stroke="#29465D"/>
+<text x="839" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">LANGUAGES FOUND</text>
+<text x="839" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">24</text>
+<text x="42" y="282" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">LANGUAGES ACROSS REPOSITORIES</text>
+<text x="42" y="304" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="11">How many of your repositories contain each language</text>
+<text x="1075" y="304" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1">REPOSITORY COUNT</text>
+<text x="42" y="347" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">JavaScript</text>
+<rect x="220" y="333" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="333" width="650.0" height="12" rx="6" fill="#F1E05A"/>
+<text x="905" y="345" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">55</text>
+<text x="1075" y="345" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="390" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">HTML</text>
+<rect x="220" y="376" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="376" width="555.5" height="12" rx="6" fill="#E34C26"/>
+<text x="905" y="388" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">47</text>
+<text x="1075" y="388" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="433" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">CSS</text>
+<rect x="220" y="419" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="419" width="472.7" height="12" rx="6" fill="#563D7C"/>
+<text x="905" y="431" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">40</text>
+<text x="1075" y="431" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="476" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Python</text>
+<rect x="220" y="462" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="462" width="342.7" height="12" rx="6" fill="#3572A5"/>
+<text x="905" y="474" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">29</text>
+<text x="1075" y="474" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="519" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">TypeScript</text>
+<rect x="220" y="505" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="505" width="200.9" height="12" rx="6" fill="#3178C6"/>
+<text x="905" y="517" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">17</text>
+<text x="1075" y="517" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="562" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Shell</text>
+<rect x="220" y="548" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="548" width="177.3" height="12" rx="6" fill="#89E051"/>
+<text x="905" y="560" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">15</text>
+<text x="1075" y="560" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="605" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Dockerfile</text>
+<rect x="220" y="591" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="591" width="130.0" height="12" rx="6" fill="#384D54"/>
+<text x="905" y="603" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">11</text>
+<text x="1075" y="603" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="648" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Makefile</text>
+<rect x="220" y="634" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="634" width="94.5" height="12" rx="6" fill="#43C6D9"/>
+<text x="905" y="646" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">8</text>
+<text x="1075" y="646" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="691" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Go</text>
+<rect x="220" y="677" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="677" width="70.9" height="12" rx="6" fill="#00ADD8"/>
+<text x="905" y="689" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">6</text>
+<text x="1075" y="689" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<text x="42" y="734" fill="#EAF2F8" font-family="Segoe UI,Arial,sans-serif" font-size="13">C++</text>
+<rect x="220" y="720" width="650" height="12" rx="6" fill="#1B3448"/>
+<rect x="220" y="720" width="59.1" height="12" rx="6" fill="#F34B7D"/>
+<text x="905" y="732" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">5</text>
+<text x="1075" y="732" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">repos</text>
+<path d="M42 785H1078" stroke="#29465D"/>
+<text x="42" y="823" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">CODE COMPOSITION</text>
+<text x="42" y="845" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="11">Share of detected source bytes · not a skill rating</text>
+<rect x="42" y="868" width="1036" height="22" rx="11" fill="#1B3448"/>
+<rect x="42.00" y="868" width="181.83" height="22" fill="#F1E05A"/>
+<rect x="223.83" y="868" width="10.57" height="22" fill="#E34C26"/>
+<rect x="234.39" y="868" width="5.30" height="22" fill="#563D7C"/>
+<rect x="239.69" y="868" width="51.97" height="22" fill="#3572A5"/>
+<rect x="291.67" y="868" width="95.19" height="22" fill="#3178C6"/>
+<rect x="386.86" y="868" width="1.68" height="22" fill="#89E051"/>
+<rect x="388.54" y="868" width="52.33" height="22" fill="#00ADD8"/>
+<rect x="440.87" y="868" width="84.79" height="22" fill="#F34B7D"/>
+<rect x="525.67" y="868" width="1.14" height="22" fill="#43C6D9"/>
+<rect x="526.80" y="868" width="510.45" height="22" fill="#858585"/>
+<rect x="1037.25" y="868" width="14.03" height="22" fill="#C6538C"/>
+<rect x="1051.28" y="868" width="7.24" height="22" fill="#43C6D9"/>
+<rect x="1058.52" y="868" width="14.08" height="22" fill="#41B883"/>
+<rect x="1072.60" y="868" width="1.50" height="22" fill="#DEA584"/>
+<rect x="1074.10" y="868" width="1.39" height="22" fill="#43C6D9"/>
+<rect x="42" y="912" width="9" height="9" rx="2" fill="#F1E05A"/>
+<text x="60" y="922" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
+<text x="522" y="922" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">17.6%</text>
+<rect x="562" y="912" width="9" height="9" rx="2" fill="#E34C26"/>
+<text x="580" y="922" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">HTML</text>
+<text x="1042" y="922" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">1.0%</text>
+<rect x="42" y="937" width="9" height="9" rx="2" fill="#563D7C"/>
+<text x="60" y="947" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">CSS</text>
+<text x="522" y="947" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">0.5%</text>
+<rect x="562" y="937" width="9" height="9" rx="2" fill="#3572A5"/>
+<text x="580" y="947" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Python</text>
+<text x="1042" y="947" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">5.0%</text>
+<rect x="42" y="962" width="9" height="9" rx="2" fill="#3178C6"/>
+<text x="60" y="972" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">TypeScript</text>
+<text x="522" y="972" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">9.2%</text>
+<rect x="562" y="962" width="9" height="9" rx="2" fill="#89E051"/>
+<text x="580" y="972" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Shell</text>
+<text x="1042" y="972" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">0.2%</text>
+<rect x="42" y="987" width="9" height="9" rx="2" fill="#384D54"/>
+<text x="60" y="997" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Dockerfile</text>
+<text x="522" y="997" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">0.0%</text>
+<rect x="562" y="987" width="9" height="9" rx="2" fill="#43C6D9"/>
+<text x="580" y="997" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Makefile</text>
+<text x="1042" y="997" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">0.0%</text>
+<rect x="42" y="1012" width="9" height="9" rx="2" fill="#00ADD8"/>
+<text x="60" y="1022" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Go</text>
+<text x="522" y="1022" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">5.1%</text>
+<rect x="562" y="1012" width="9" height="9" rx="2" fill="#F34B7D"/>
+<text x="580" y="1022" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">C++</text>
+<text x="1042" y="1022" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">8.2%</text>
+<rect x="42" y="1037" width="9" height="9" rx="2" fill="#43C6D9"/>
+<text x="60" y="1047" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">PLpgSQL</text>
+<text x="522" y="1047" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">0.1%</text>
+<rect x="562" y="1037" width="9" height="9" rx="2" fill="#858585"/>
+<text x="580" y="1047" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">C</text>
+<text x="1042" y="1047" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">49.3%</text>
+<text x="42" y="916" fill="#71899D" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated 2026-12-17 09:18 UTC · Forks excluded · Archived repositories included · Multi-language repos counted in each language</text>
 </svg>
