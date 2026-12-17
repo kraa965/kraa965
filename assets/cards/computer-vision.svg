@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="174" viewBox="0 0 580 174">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D2D"/><stop offset="1" stop-color="#09131F"/></linearGradient><linearGradient id="a"><stop stop-color="#2DBDEB"/><stop offset="1" stop-color="#43E0BD"/></linearGradient></defs>
+
+  
+    <linearGradient id="wolf-card-sweep"
+                    gradientUnits="userSpaceOnUse"
+                    x1="-243.6" y1="0" x2="0.0" y2="0">
+      <stop offset="0" stop-color="#4AD9FF" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#4AD9FF" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#B8F4FF" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#4AD9FF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4AD9FF" stop-opacity="0"/>
+    </linearGradient>
+  
+
 <rect x="1" y="1" width="578" height="172" rx="14" fill="url(#bg)" stroke="#29465D"/>
 <path d="M22 20H558" stroke="#27465D"/>
 <text x="26" y="54" fill="#4DDCF7" font-family="Segoe UI,Arial" font-size="12" letter-spacing="2">06 / DOMAIN</text>
@@ -11,4 +24,17 @@
           keyTimes="0;0.35;0.8;1" dur="6s" repeatCount="indefinite"/>
 </path>
 <circle cx="542" cy="145" r="4" fill="#3DE0BD"/>
+
+  <!-- wolf-card-sweep -->
+  <rect x="-243.60" y="0.00"
+        width="243.60" height="174.00"
+        fill="url(#wolf-card-sweep)"
+        opacity="0.9"
+        pointer-events="none">
+    <animate attributeName="x"
+             values="-243.60;580.00"
+             dur="4.8s"
+             repeatCount="indefinite"/>
+  </rect>
+
 </svg>
