@@ -126,6 +126,7 @@ A selection of repositories from my GitHub. Each project is linked to its source
 
 <sub>Project cards link directly to source repositories. The language dashboard below is computed from repository metadata rather than manually assigned labels.</sub>
 
+
 ## REPOSITORY LANGUAGE DASHBOARD
 
 <div align="center">
@@ -134,29 +135,8 @@ A selection of repositories from my GitHub. Each project is linked to its source
 
 </div>
 
-This dashboard is generated directly from GitHub repository metadata, including private repositories accessible to the token. Only aggregate counts and language totals are published; private repository names, descriptions, URLs and source code are never included. It includes two different views:
+<sub>Repository Count shows how many projects use each programming language. Code Composition displays each language's share of the total code volume. Portfolio Overview summarizes repositories, stars, forks and detected languages.</sub>
 
-- **Repository count:** how many original repositories contain each language.
-- **Code composition:** each language's share of the total source bytes reported by GitHub.
-- **Portfolio totals:** owned repositories (public + private), stars, forks and detected languages.
-
-The two language charts answer different questions: repository count shows breadth across projects; code composition shows where most of the code volume sits.
-
-**Counting rules:** forks are excluded; archived repositories are included; one repository can count toward multiple languages. Language percentages represent GitHub's reported bytes, not skill level or time spent coding. Private repositories contribute to aggregate totals, but their names and source contents are not published.
-
-<details>
-<summary><b>Статистика · правила подсчёта</b></summary>
-
-Дашборд автоматически собирает данные GitHub:
-- количество собственных публичных репозиториев, в которых встречается каждый язык;
-- суммарный объём кода по языкам;
-- количество публичных репозиториев, звёзд и форков.
-
-Форки исключены, архивные репозитории учитываются. Один репозиторий может входить сразу в несколько языковых категорий. Проценты отражают объём кода по данным GitHub, а не уровень владения языком.
-
-</details>
-
-<sub>To refresh the dashboard: GitHub → Actions → Profile Repository Dashboard → Run workflow. The workflow requires the repository Actions secret `METRICS_TOKEN` (fine-grained PAT with Metadata: read access to the selected repositories). It deliberately fails rather than publishing partial data if GitHub API requests are rate-limited or unavailable.</sub>
 
 ## CONTRIBUTION ACTIVITY
 
