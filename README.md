@@ -11,11 +11,22 @@
 ### I build intelligent software and engineer the systems behind it.
 *Создаю интеллектуальные программные продукты и проектирую системы, которые за ними стоят.*
 
-[ABOUT](#about) · [ENGINEERING](#engineering-domains) · [TECH STACK](#technology-stack) · [PROJECTS](#selected-work) · [REPOSITORY DATA](#repository-language-dashboard)
+[ABOUT](#about) · [ENGINEERING](#engineering-domains) · [TECH STACK](#technology-stack) · [PROJECTS](#selected-work) · [ANALYTICS](#repository-language-dashboard)
 
 </div>
 
 ---
+
+## ENGINEERING SNAPSHOT
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROFILE-ENGINEERING_PORTFOLIO-0D1D2D?style=for-the-badge&labelColor=10283A&color=2DBDEB" alt="Engineering portfolio">
+<img src="https://img.shields.io/badge/FOCUS-AI_%2F_SOFTWARE_%2F_INFRA-0D1D2D?style=for-the-badge&labelColor=10283A&color=43E0BD" alt="Focus areas">
+
+</div>
+
+Live repository, star, fork and language totals are generated in the dashboard below from GitHub API data.
 
 ## ABOUT
 
@@ -104,7 +115,16 @@ A selection of repositories from my GitHub. Each project is linked to its source
 
 </div>
 
-<sub>These are the repositories selected in the previous profile draft. Replace or reorder them whenever you want to highlight different flagship projects.</sub>
+### WHAT THESE PROJECTS DEMONSTRATE
+
+| Engineering area | Evidence to look for |
+|---|---|
+| Application development | UI structure, reusable components, application logic |
+| Document processing | File handling, rendering, browser-side workflows |
+| Frontend engineering | React, JavaScript, responsive interfaces |
+| Product engineering | Turning requirements into usable software |
+
+<sub>Project cards link directly to source repositories. The language dashboard below is computed from repository metadata rather than manually assigned labels.</sub>
 
 ## REPOSITORY LANGUAGE DASHBOARD
 
@@ -114,12 +134,15 @@ A selection of repositories from my GitHub. Each project is linked to its source
 
 </div>
 
-This dashboard is generated directly from GitHub repository metadata. It shows:
-- how many original public repositories use each language;
-- the aggregate code volume by language;
-- public repository, star and fork totals.
+This dashboard is generated directly from GitHub repository metadata, including private repositories accessible to the token. Only aggregate counts and language totals are published; private repository names, descriptions, URLs and source code are never included. It includes two different views:
 
-**Counting rules:** forks are excluded; archived repositories are included; one repository can count toward multiple languages. Language percentages represent GitHub's reported bytes, not skill level or time spent coding.
+- **Repository count:** how many original repositories contain each language.
+- **Code composition:** each language's share of the total source bytes reported by GitHub.
+- **Portfolio totals:** owned repositories (public + private), stars, forks and detected languages.
+
+The two language charts answer different questions: repository count shows breadth across projects; code composition shows where most of the code volume sits.
+
+**Counting rules:** forks are excluded; archived repositories are included; one repository can count toward multiple languages. Language percentages represent GitHub's reported bytes, not skill level or time spent coding. Private repositories contribute to aggregate totals, but their names and source contents are not published.
 
 <details>
 <summary><b>Статистика · правила подсчёта</b></summary>
@@ -132,6 +155,8 @@ This dashboard is generated directly from GitHub repository metadata. It shows:
 Форки исключены, архивные репозитории учитываются. Один репозиторий может входить сразу в несколько языковых категорий. Проценты отражают объём кода по данным GitHub, а не уровень владения языком.
 
 </details>
+
+<sub>To refresh the dashboard: GitHub → Actions → Profile Repository Dashboard → Run workflow. The workflow requires the repository Actions secret `METRICS_TOKEN` (fine-grained PAT with Metadata: read access to the selected repositories). It deliberately fails rather than publishing partial data if GitHub API requests are rate-limited or unavailable.</sub>
 
 ## CONTRIBUTION ACTIVITY
 
