@@ -87,7 +87,7 @@ def build_svg(repos, language_repos, language_bytes, total_stars, total_forks):
     languages = sorted(language_repos, key=lambda x: (language_repos[x], language_bytes[x]), reverse=True)
     total_bytes = sum(language_bytes.values())
     top = languages[:10]
-    height = 510 + len(top) * 43
+    height = 650 + len(top) * 43
     max_count = max(language_repos.values(), default=1)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
