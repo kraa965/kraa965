@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="578" height="172" rx="14" fill="url(#bg)" stroke="#29465D"/>
 <path d="M22 20H558" stroke="#27465D"/>
 <text x="26" y="54" fill="#4DDCF7" font-family="Segoe UI,Arial" font-size="12" letter-spacing="2">01 / DOMAIN</text>
-<text x="26" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial" font-size="22" font-weight="700" letter-spacing=".4">AI & NEURAL NETWORKS</text>
+<text x="26" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial" font-size="22" font-weight="700" letter-spacing=".4">AI &amp; NEURAL NETWORKS</text>
 <text x="26" y="124" fill="#9EB4C6" font-family="Segoe UI,Arial" font-size="13">Applied AI · Neural systems · ML integration</text>
 <path d="M26 146H88" stroke="url(#a)" stroke-width="3" stroke-linecap="round"/>
 <circle cx="542" cy="145" r="4" fill="#3DE0BD"/>
