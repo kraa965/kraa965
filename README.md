@@ -2,10 +2,8 @@
 
 <img src="./assets/wolf965-banner.svg" width="100%" alt="WOLF 965 — Digital Engineering Portfolio">
 
-<br>
-
 <a href="https://github.com/kraa965"><img src="https://img.shields.io/badge/GITHUB-KRAA965-0B1725?style=for-the-badge&logo=github&logoColor=55DFFF" alt="GitHub"></a>
-<img src="https://img.shields.io/badge/IT_LEAD-TECHNOLOGY-10283A?style=for-the-badge&labelColor=0B1725" alt="IT Lead">
+<img src="https://img.shields.io/badge/ROLE-IT_LEAD-10283A?style=for-the-badge&labelColor=0B1725" alt="IT Lead">
 <img src="https://img.shields.io/badge/FOCUS-AI_%2F_SOFTWARE-10283A?style=for-the-badge&labelColor=0B1725" alt="AI and Software">
 
 <br><br>
@@ -13,7 +11,7 @@
 ### I build intelligent software and engineer the systems behind it.
 *Создаю интеллектуальные программные продукты и проектирую системы, которые за ними стоят.*
 
-[ABOUT](#about)　·　[DOMAINS](#engineering-domains)　·　[STACK](#technology-stack)　·　[WORK](#selected-work)　·　[METRICS](#github-metrics)
+[ABOUT](#about) · [ENGINEERING](#engineering-domains) · [TECH STACK](#technology-stack) · [PROJECTS](#selected-work) · [REPOSITORY DATA](#repository-language-dashboard)
 
 </div>
 
@@ -23,16 +21,14 @@
 
 **IT Department Lead · Software Engineer · AI Developer**
 
-I work at the intersection of technology leadership and hands-on engineering — shaping technical direction, building software, integrating AI, and developing reliable infrastructure.
-
-My approach is end-to-end: understand the problem, design the architecture, build the solution, deploy it, and keep improving it.
+I combine technical leadership with hands-on engineering: shaping technical direction, building software, integrating AI, and developing infrastructure. My work spans the full product lifecycle — from architecture and implementation to deployment and continuous improvement.
 
 <details>
 <summary><b>Русская версия</b></summary>
 
-Я работаю на стыке управления IT и инженерной разработки: определяю техническое направление, создаю программные продукты, интегрирую AI и развиваю надёжную инфраструктуру.
+**Руководитель IT-отдела · Разработчик ПО · AI-разработчик**
 
-Мой подход охватывает полный цикл: разобраться в задаче, спроектировать архитектуру, реализовать решение, развернуть его и последовательно улучшать.
+Совмещаю техническое управление с практической разработкой: определяю техническое направление, создаю программные продукты, интегрирую AI и развиваю инфраструктуру. Работаю с полным циклом продукта — от архитектуры и реализации до развёртывания и дальнейшего развития.
 
 </details>
 
@@ -58,13 +54,13 @@ My approach is end-to-end: understand the problem, design the architecture, buil
 </div>
 
 <details>
-<summary><b>Направления · подробнее на русском</b></summary>
+<summary><b>Направления · подробнее</b></summary>
 
 - **AI и нейронные сети:** прикладные AI-системы, интеграция моделей, интеллектуальная автоматизация.
-- **Разработка ПО:** Python, backend, архитектура приложений, автоматизация.
-- **IT-менеджмент:** техническая стратегия, развитие инфраструктуры, управление инженерными процессами.
-- **Веб-разработка:** веб-приложения, API, frontend/backend, продуктовая разработка.
-- **DevOps и инфраструктура:** Linux, Docker, развёртывание, мониторинг и self-hosted-сервисы.
+- **Software Engineering:** Python, backend, архитектура приложений, API и автоматизация.
+- **IT Management:** техническая стратегия, развитие инфраструктуры и инженерных процессов.
+- **Web Development:** frontend/backend, веб-приложения и продуктовая разработка.
+- **DevOps & Infrastructure:** Linux, Docker, развёртывание, мониторинг и self-hosted-сервисы.
 - **Computer Vision:** обработка изображений, визуальный анализ и 3D-процессы.
 
 </details>
@@ -75,7 +71,7 @@ My approach is end-to-end: understand the problem, design the architecture, buil
 
 **LANGUAGES & DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,rust,html,css&theme=dark" alt="Python JavaScript TypeScript Rust HTML CSS">
+<img src="https://skillicons.dev/icons?i=python,js,ts,rust,html,css,cpp&theme=dark" alt="Python JavaScript TypeScript Rust HTML CSS C++">
 
 **PLATFORMS & TOOLING**
 
@@ -83,12 +79,11 @@ My approach is end-to-end: understand the problem, design the architecture, buil
 
 </div>
 
-<sub>Technologies shown reflect tools used across projects; the icons are not intended as a proficiency ranking.</sub>
+The language dashboard below is generated from repository data. The technology icons above are a concise stack overview, not a proficiency ranking.
 
 ## SELECTED WORK
 
-A selection of public repositories from my GitHub.  
-*Подборка публичных репозиториев.*
+A selection of repositories from my GitHub. Each project is linked to its source repository.
 
 <div align="center">
 
@@ -109,26 +104,40 @@ A selection of public repositories from my GitHub.
 
 </div>
 
-<sub>These six repositories were visible in the profile screenshot. For a stronger portfolio, replace or reorder them to feature your best maintained products and demos.</sub>
+<sub>These are the repositories selected in the previous profile draft. Replace or reorder them whenever you want to highlight different flagship projects.</sub>
 
-## GITHUB METRICS
+## REPOSITORY LANGUAGE DASHBOARD
 
 <div align="center">
 
-<img src="./github-metrics.svg" width="100%" alt="GitHub metrics">
-
-<img src="https://streak-stats.demolab.com?user=kraa965&theme=transparent&hide_border=true&ring=4AD9FF&fire=4AD9FF&currStreakLabel=4AD9FF&sideLabels=B8C7D9&dates=71869D" width="100%" alt="Contribution streak">
+<img src="./assets/generated/language-dashboard.svg" width="100%" alt="Repository language statistics">
 
 </div>
 
+This dashboard is generated directly from GitHub repository metadata. It shows:
+- how many original public repositories use each language;
+- the aggregate code volume by language;
+- public repository, star and fork totals.
+
+**Counting rules:** forks are excluded; archived repositories are included; one repository can count toward multiple languages. Language percentages represent GitHub's reported bytes, not skill level or time spent coding.
+
 <details>
-<summary><b>Contribution activity · Активность</b></summary>
+<summary><b>Статистика · правила подсчёта</b></summary>
+
+Дашборд автоматически собирает данные GitHub:
+- количество собственных публичных репозиториев, в которых встречается каждый язык;
+- суммарный объём кода по языкам;
+- количество публичных репозиториев, звёзд и форков.
+
+Форки исключены, архивные репозитории учитываются. Один репозиторий может входить сразу в несколько языковых категорий. Проценты отражают объём кода по данным GitHub, а не уровень владения языком.
+
+</details>
+
+## CONTRIBUTION ACTIVITY
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kraa965/kraa965/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
 </div>
-
-</details>
 
 ---
 
@@ -136,7 +145,7 @@ A selection of public repositories from my GitHub.
 
 ### BUILD WITH PURPOSE. ENGINEER WITH PRECISION.
 
-**WOLF 965**　/　IT LEAD · SOFTWARE · AI
+**WOLF 965** / IT LEAD · SOFTWARE · AI
 
 <a href="https://github.com/kraa965"><img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-0B1725?style=for-the-badge&logo=github&logoColor=55DFFF" alt="Explore my GitHub"></a>
 

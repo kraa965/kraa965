@@ -1,64 +1,38 @@
-# WOLF 965 — Cyber Executive profile
+# Установка обновлённого GitHub-профиля
 
-## В комплекте
+## Что изменено
 
-- `README.md` — новая двуязычная структура профиля.
-- `assets/wolf965-banner.svg` — фирменный баннер 1280×390.
-- `assets/cards/*.svg` — 6 карточек инженерных направлений и 6 карточек публичных проектов.
-- `.github/workflows/metrics.yml` — автоматическая генерация расширенной статистики.
-- `.github/workflows/snake.yml` — ежедневная анимация contribution graph.
+- Убран блок `Recently starred repositories` и весь `lowlighter/metrics`.
+- Убраны падающий `Recent coding habits` и внешняя streak-картинка.
+- Добавлен собственный генератор `scripts/generate_language_dashboard.py`.
+- Дашборд показывает число собственных публичных репозиториев, звёзды, форки, количество репозиториев на каждом языке и долю языка по объёму кода.
+- Форки исключены; архивные собственные репозитории учитываются.
+- Один репозиторий может учитываться в нескольких языках.
+- Сохранены фирменный баннер, карточки направлений и выбранных проектов, а также contribution snake.
 
-## Установка через VS Code
+## Установка
 
-1. Скачай и распакуй архив.
-2. В VS Code открой именно локальный репозиторий `kraa965` — каталог, внутри которого находится `.git`.
-3. Сохрани резервную копию старых `README.md`, `assets` и `.github/workflows`.
-4. Скопируй содержимое распакованного каталога `kraa965-cyber-executive` в корень репозитория `kraa965`, разрешив замену файлов.
-5. Проверь структуру:
+Распакуй архив в корень локального репозитория `kraa965` и разреши замену файлов. Важно сохранить папку `.github` — в ней находятся обновлённые workflow.
 
-```text
-kraa965/
-├── .github/
-│   └── workflows/
-│       ├── metrics.yml
-│       └── snake.yml
-├── assets/
-│   ├── wolf965-banner.svg
-│   └── cards/
-├── README.md
-└── ...
-```
+Затем из PowerShell в корне репозитория:
 
-6. В терминале VS Code выполни:
-
-```bash
-git status
-git add README.md assets .github/workflows
-git commit -m "Build cyber executive GitHub profile"
+```powershell
+git add README.md .github scripts assets
+git commit -m "feat(profile): replace metrics with repository language dashboard"
 git push origin main
 ```
 
-## Включение статистики
+## Запуск
 
-Для `metrics.yml` нужен Personal Access Token GitHub.
+1. Открой GitHub → `kraa965/kraa965` → **Actions**.
+2. Выбери **Profile Repository Dashboard**.
+3. Нажми **Run workflow**.
+4. После успешного запуска проверь файл `assets/generated/language-dashboard.svg` в ветке `main`.
 
-1. Создай fine-grained token в GitHub Settings → Developer settings → Personal access tokens.
-2. Выбери владельца `kraa965` и доступ к репозиторию `kraa965`.
-3. Дай разрешение **Contents: Read and write**. Для расширенных данных по публичным репозиториям можно включить доступ чтения Metadata; если нужны приватные метрики — предоставь соответствующий доступ осознанно.
-4. В репозитории открой Settings → Secrets and variables → Actions → New repository secret.
-5. Имя секрета: `METRICS_TOKEN`; значение — созданный токен.
-6. Открой Actions и вручную запусти `GitHub Metrics`.
+Workflow использует существующий `METRICS_TOKEN` как необязательный секрет для увеличения лимита GitHub API. Для публичных репозиториев без секрета остаётся доступен unauthenticated API, но лимит запросов ниже.
 
-Для contribution snake отдельный PAT не нужен: workflow использует `GITHUB_TOKEN`. Если GitHub запретит запись, проверь Settings → Actions → General → Workflow permissions → Read and write permissions.
+Если workflow завершился ошибкой API rate limit, создай classic PAT с минимально необходимыми правами чтения публичных репозиториев и сохрани его в Settings → Secrets and variables → Actions → `METRICS_TOKEN`. Сам токен никуда в README или код не вставляй.
 
-## Важные замечания
+## Как обновляется статистика
 
-- GitHub Actions могут быть отключены в настройках репозитория или организацией.
-- `github-metrics.svg` появится после успешного запуска Metrics. До этого в README блок статистики будет пустым.
-- Snake SVG публикуется в ветку `output`; картинка появится после первого успешного запуска workflow.
-- Карточки проектов основаны на шести публичных репозиториях, видимых на присланном скриншоте. Проверь актуальность ссылок и замени подборку на сильнейшие проекты, когда выберешь их.
-- `Europe/Stockholm` задан как часовой пояс статистики; его можно поменять в workflow.
-
-## Почему это работает в GitHub
-
-README использует поддерживаемый GitHub Markdown и ограниченный HTML: изображения, таблицы, ссылки и раскрывающиеся блоки. Графический стиль вынесен в локальные SVG, поэтому он не зависит от CSS, который GitHub удаляет из README.
+Дашборд пересобирается раз в неделю, вручную или при изменении генератора/workflow. Он считает языки по данным GitHub Languages API. Количество репозиториев по языку — это число репозиториев, в которых GitHub обнаружил этот язык. Проценты — доля байтов кода, возвращённых API. Это объективная статистика состава репозиториев, но не автоматическая оценка уровня навыка.
