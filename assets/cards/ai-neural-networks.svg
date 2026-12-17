@@ -5,6 +5,10 @@
 <text x="26" y="54" fill="#4DDCF7" font-family="Segoe UI,Arial" font-size="12" letter-spacing="2">01 / DOMAIN</text>
 <text x="26" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial" font-size="22" font-weight="700" letter-spacing=".4">AI &amp; NEURAL NETWORKS</text>
 <text x="26" y="124" fill="#9EB4C6" font-family="Segoe UI,Arial" font-size="13">Applied AI · Neural systems · ML integration</text>
-<path d="M26 146H88" stroke="url(#a)" stroke-width="3" stroke-linecap="round"/>
+<path d="M26 146H88" stroke="url(#a)" stroke-width="3"
+ stroke-linecap="round" stroke-dasharray="62" stroke-dashoffset="62">
+ <animate attributeName="stroke-dashoffset" values="62;0;0;62"
+          keyTimes="0;0.35;0.8;1" dur="6s" repeatCount="indefinite"/>
+</path>
 <circle cx="542" cy="145" r="4" fill="#3DE0BD"/>
 </svg>
