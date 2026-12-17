@@ -1,5 +1,5 @@
-# WOLF 965 — Cyber Engineering
+# WOLF 965 — Cyber Executive
 
-Premium dark engineering aesthetic: deep navy (#070B13), cyan (#4AD9FF), teal (#35D9B6), subtle technical grid, geometric wolf mark, precise typography, and restrained system-panel details.
+Direction: premium cyber engineering, not gaming/esports. Deep navy background (#060B13), electric cyan (#4AD9FF), teal (#3CE0BC), technical grid, geometric wolf emblem, disciplined typography and a compact engineering-domain panel.
 
-Banner canvas: 1200 × 360 px. The design is intentionally closer to a software engineering portfolio than a gaming/esports identity.
+Canvas: 1280 × 390. Keep the banner self-contained as SVG. README uses local assets so the profile is not dependent on external image hosts for its main identity.

@@ -1,47 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">WOLF 965 — Digital Engineering</title>
-<desc id="d">Premium dark cyber portfolio banner with a geometric wolf mark and engineering system panel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+<title id="title">WOLF 965 — Cyber Executive Engineering</title>
+<desc id="desc">A premium dark engineering portfolio banner with a geometric wolf insignia, cyan accents and an abstract system architecture grid.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B13"/><stop offset=".58" stop-color="#0B1725"/><stop offset="1" stop-color="#08111D"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#27BCEB"/><stop offset=".55" stop-color="#5BE5FF"/><stop offset="1" stop-color="#3CE0C1"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10263A" stop-opacity=".88"/><stop offset="1" stop-color="#0A1421" stop-opacity=".7"/></linearGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#28465D" stroke-width=".7" opacity=".34"/></pattern>
-  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060B13"/><stop offset=".52" stop-color="#0B1928"/><stop offset="1" stop-color="#07111D"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22BCEB"/><stop offset=".52" stop-color="#64E4FF"/><stop offset="1" stop-color="#3CE0BC"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#1C7191" stop-opacity=".35"/><stop offset="1" stop-color="#1C7191" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#31516A" stroke-width=".7" opacity=".34"/></pattern>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="20" fill="url(#grid)"/>
-<path d="M0 315H1200" stroke="#1D3A50"/>
-<path d="M0 50H390L430 90H610" fill="none" stroke="#2B91B8" stroke-width="1.5" opacity=".5"/>
-<path d="M830 0V36L872 78H1200" fill="none" stroke="#2B91B8" stroke-width="1.5" opacity=".45"/>
-<g transform="translate(66 78)" filter="url(#glow)">
-  <path d="M94 0L18 48L35 160L94 203L153 160L170 48L94 0Z" fill="#0C2030" stroke="#4AD9FF" stroke-width="3"/>
-  <path d="M25 51L78 69L93 116L49 108L35 157Z" fill="#48D9FF" opacity=".9"/>
-  <path d="M163 51L110 69L95 116L139 108L153 157Z" fill="#48D9FF" opacity=".9"/>
-  <path d="M78 69L94 29L110 69L95 116L93 116Z" fill="#DDFBFF"/>
-  <path d="M49 108L94 137L139 108L94 175Z" fill="#102F46" stroke="#48D9FF" stroke-width="2"/>
-  <path d="M77 151L94 166L111 151" fill="none" stroke="#35E0C0" stroke-width="3"/>
+<rect width="1280" height="390" rx="18" fill="url(#bg)"/>
+<rect width="1280" height="390" rx="18" fill="url(#grid)"/>
+<ellipse cx="225" cy="188" rx="260" ry="240" fill="url(#halo)"/>
+<path d="M0 65H405L454 114H650M0 328H290L322 296H520M910 0V55L966 111H1280" fill="none" stroke="#2B7797" stroke-width="1.3" opacity=".48"/>
+<path d="M0 359H1280" stroke="#21435A"/>
+<g transform="translate(78 82)" filter="url(#glow)">
+ <path d="M112 0L18 57L39 183L112 237L185 183L206 57Z" fill="#0B2030" stroke="#4AD9FF" stroke-width="3"/>
+ <path d="M25 61L91 79L110 137L55 125L39 181Z" fill="#43D4F5" opacity=".9"/>
+ <path d="M199 61L133 79L114 137L169 125L185 181Z" fill="#43D4F5" opacity=".9"/>
+ <path d="M91 79L112 29L133 79L114 137L110 137Z" fill="#E5FAFF"/>
+ <path d="M55 125L112 160L169 125L112 205Z" fill="#0E344A" stroke="#4AD9FF" stroke-width="2"/>
+ <path d="M88 177L112 194L136 177" fill="none" stroke="#39E0BC" stroke-width="3"/>
 </g>
 <g font-family="Segoe UI,Arial,sans-serif">
-  <text x="286" y="126" fill="#F2F8FC" font-size="61" font-weight="800" letter-spacing="5">WOLF 965</text>
-  <rect x="290" y="151" width="54" height="3" rx="1.5" fill="url(#cyan)"/>
-  <text x="290" y="190" fill="#58DFFF" font-size="21" font-weight="700" letter-spacing="3.3">DIGITAL ENGINEERING PORTFOLIO</text>
-  <text x="290" y="226" fill="#B5C8D9" font-size="16" letter-spacing="1.8">IT LEAD  /  SOFTWARE ENGINEER  /  AI DEVELOPER</text>
-  <text x="290" y="284" fill="#6F8AA2" font-size="12" letter-spacing="2.5">ARCHITECTURE · SOFTWARE · INTELLIGENT SYSTEMS</text>
-  <text x="1118" y="43" fill="#4AD9FF" font-size="11" text-anchor="end" letter-spacing="2">KRAA965  //  ENGINEERING</text>
+ <text x="350" y="126" fill="#F2F8FC" font-size="68" font-weight="800" letter-spacing="5">WOLF 965</text>
+ <rect x="354" y="151" width="68" height="4" rx="2" fill="url(#neon)"/>
+ <text x="354" y="194" fill="#59DDF8" font-size="22" font-weight="700" letter-spacing="3.1">DIGITAL ENGINEERING PORTFOLIO</text>
+ <text x="354" y="232" fill="#C0D0DE" font-size="17" letter-spacing="1.4">IT LEAD  /  SOFTWARE ENGINEER  /  AI DEVELOPER</text>
+ <text x="354" y="302" fill="#7893A9" font-size="12" letter-spacing="3">ARCHITECTURE  ·  INTELLIGENCE  ·  INFRASTRUCTURE</text>
+ <text x="1210" y="43" fill="#56DDF8" font-size="11" text-anchor="end" letter-spacing="2.5">KRAA965 // SYSTEMS THINKING</text>
 </g>
-<g transform="translate(824 100)">
-  <rect width="320" height="190" rx="12" fill="url(#panel)" stroke="#24465F"/>
-  <text x="22" y="30" fill="#7798B2" font-size="10" font-family="Segoe UI,Arial" letter-spacing="2">ENGINEERING DOMAINS</text>
-  <g font-family="Segoe UI,Arial" font-size="12" fill="#D9EAF4">
-    <text x="22" y="64">01</text><text x="57" y="64">ARTIFICIAL INTELLIGENCE</text>
-    <text x="22" y="96">02</text><text x="57" y="96">SOFTWARE ENGINEERING</text>
-    <text x="22" y="128">03</text><text x="57" y="128">IT &amp; INFRASTRUCTURE</text>
-    <text x="22" y="160">04</text><text x="57" y="160">COMPUTER VISION</text>
-  </g>
-  <g stroke="url(#cyan)" stroke-width="2" fill="none" opacity=".9">
-    <path d="M22 75H298M22 107H298M22 139H298"/>
-    <path d="M274 53l7 7 12-15" filter="url(#glow)"/>
-  </g>
-  <circle cx="298" cy="174" r="3" fill="#39DDBD"/>
+<g transform="translate(906 103)">
+ <rect width="300" height="204" rx="13" fill="#091522" fill-opacity=".92" stroke="#2A506A"/>
+ <text x="22" y="31" fill="#789BB4" font-family="Segoe UI,Arial" font-size="10" letter-spacing="2.2">CORE ENGINEERING DOMAINS</text>
+ <g font-family="Segoe UI,Arial" font-size="12" fill="#D9EAF4">
+  <text x="22" y="67">01</text><text x="57" y="67">ARTIFICIAL INTELLIGENCE</text>
+  <text x="22" y="101">02</text><text x="57" y="101">SOFTWARE ENGINEERING</text>
+  <text x="22" y="135">03</text><text x="57" y="135">IT &amp; INFRASTRUCTURE</text>
+  <text x="22" y="169">04</text><text x="57" y="169">COMPUTER VISION</text>
+ </g>
+ <g stroke="url(#neon)" stroke-width="1.5" opacity=".85"><path d="M22 79H278M22 113H278M22 147H278"/></g>
+ <circle cx="278" cy="185" r="3" fill="#39E0BC"/>
 </g>
 </svg>
