@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="940" viewBox="0 0 1120 940">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1080" viewBox="0 0 1120 1080">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D2D"/><stop offset="1" stop-color="#07111D"/></linearGradient><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DBDEB"/><stop offset="1" stop-color="#43E0BD"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="9"/></filter></defs>
-<rect width="1120" height="940" rx="20" fill="url(#bg)" stroke="#29465D"/>
+<rect width="1120" height="1080" rx="20" fill="url(#bg)" stroke="#29465D"/>
 <circle cx="1050" cy="35" r="95" fill="#1D7994" opacity=".12" filter="url(#soft)"/>
 <text x="42" y="48" fill="#4DDCF7" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">WOLF 965 / ENGINEERING ANALYTICS</text>
 <text x="42" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">YOUR CODEBASE, BY THE NUMBERS</text>
@@ -131,5 +131,5 @@
 <rect x="562" y="1037" width="9" height="9" rx="2" fill="#858585"/>
 <text x="580" y="1047" fill="#DCE8F1" font-family="Segoe UI,Arial,sans-serif" font-size="12">C</text>
 <text x="1042" y="1047" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="12">49.3%</text>
-<text x="42" y="916" fill="#71899D" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated 2026-12-17 09:24 UTC · Forks excluded · Archived repositories included · Multi-language repos counted in each language</text>
+<text x="42" y="1056" fill="#71899D" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated 2026-12-17 09:26 UTC · Forks excluded · Archived repositories included · Multi-language repos counted in each language</text>
 </svg>
