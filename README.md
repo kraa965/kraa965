@@ -1,121 +1,186 @@
 <div align="center">
 
-<img src="./assets/wolf965-banner.svg" alt="WOLF 965 — Software, AI, Infrastructure" width="100%">
+<img src="./assets/wolf965-banner.svg" width="100%" alt="WOLF 965 — Digital Engineering Portfolio">
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-kraa965-101827?style=for-the-badge&logo=github&logoColor=48D9FF)](https://github.com/kraa965)
-[![Focus](https://img.shields.io/badge/FOCUS-AI%20%2F%20SOFTWARE%20%2F%20INFRA-101827?style=for-the-badge&labelColor=101827&color=12334A)](https://github.com/kraa965)
+<a href="https://github.com/kraa965"><img src="https://img.shields.io/badge/GITHUB-KRAA965-0B1725?style=for-the-badge&logo=github&logoColor=55DFFF&labelColor=0B1725" alt="GitHub"></a>
+<img src="https://img.shields.io/badge/ROLE-IT%20LEAD-10283A?style=for-the-badge&labelColor=0B1725&color=16435A" alt="IT Lead">
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20SOFTWARE-10283A?style=for-the-badge&labelColor=0B1725&color=16435A" alt="AI and Software">
 
-### IT LEAD · SOFTWARE ENGINEER · AI DEVELOPER
+<br><br>
 
-**Engineering practical software, intelligent systems, and reliable infrastructure.**  
-*Создаю программные продукты, интеллектуальные системы и надёжную IT-инфраструктуру.*
+### I design systems, build software, and turn complex ideas into working products.
+*Проектирую системы, создаю программные продукты и превращаю сложные идеи в работающие решения.*
 
-[About / Обо мне](#-about--обо-мне) ·
-[Focus / Направления](#-engineering-focus--направления) ·
-[Stack / Технологии](#-technology-stack--технологии) ·
-[Projects / Проекты](#-selected-projects--избранные-проекты) ·
-[Metrics / Статистика](#-github-activity--активность-github)
+[ABOUT](#about)　·　[EXPERTISE](#expertise)　·　[TECH STACK](#technology-stack)　·　[PROJECTS](#selected-projects)　·　[ACTIVITY](#github-activity)
 
 </div>
 
 ---
 
-## `01` / About · Обо мне
+## ABOUT
 
-**EN**
+**IT Department Lead · Software Engineer · AI Developer**
 
-I'm an IT Department Lead and hands-on Software Engineer. I work across technology management and implementation: planning systems, building applications, automating workflows, and exploring AI-driven solutions.
+I combine technical leadership with hands-on engineering. My work spans software development, AI-powered solutions, web applications, computer vision, and infrastructure.
 
-I enjoy taking an idea from architecture to a working product — combining engineering discipline with practical problem-solving.
+I enjoy owning the full engineering journey — from architecture and technical decisions to implementation, deployment, and continuous improvement.
 
-**RU**
+<details>
+<summary><b>Русская версия · Обо мне</b></summary>
 
-Я руковожу IT-направлением и продолжаю самостоятельно заниматься инженерной разработкой. Работаю на стыке управления технологиями и практической реализации: проектирую системы, создаю приложения, автоматизирую процессы и разрабатываю решения на основе AI.
+Я руковожу IT-направлением и продолжаю самостоятельно заниматься инженерной разработкой. Мои направления — разработка программного обеспечения, решения на основе AI, веб-приложения, компьютерное зрение и инфраструктура.
 
-Мне интересно проходить весь путь от идеи и архитектуры до работающего продукта, сочетая системный подход с практическим решением задач.
+Мне интересен полный цикл создания продукта: от архитектуры и технических решений до реализации, развёртывания и дальнейшего развития.
 
-## `02` / Engineering Focus · Направления
+</details>
 
-| Area | What I work on / Чем занимаюсь |
-|---|---|
-| **AI & Neural Networks** | AI-powered applications, neural-network integration, applied ML solutions. / AI-приложения, интеграция нейросетей и прикладные ML-решения. |
-| **Software Engineering** | Python software, backend logic, automation, application architecture. / Разработка ПО на Python, backend, автоматизация и архитектура приложений. |
-| **IT Management** | Technical strategy, infrastructure planning, systems ownership, engineering processes. / IT-стратегия, инфраструктура, ответственность за системы и инженерные процессы. |
-| **Web Development** | Web applications, APIs, frontend/backend integration. / Веб-приложения, API и интеграция frontend/backend. |
-| **DevOps & Infrastructure** | Linux, Docker, deployment, self-hosted services and monitoring. / Linux, Docker, развёртывание, self-hosted-сервисы и мониторинг. |
-| **Computer Vision** | Image processing, visual analysis and 3D/computer-vision workflows. / Обработка изображений, визуальный анализ и задачи компьютерного зрения и 3D. |
+## EXPERTISE
 
-## `03` / Technology Stack · Технологии
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ AI & Neural Networks
+Applied AI, neural-network integration, intelligent applications and ML workflows.
+
+<sub>Прикладной AI, интеграция нейросетей, интеллектуальные приложения и ML-процессы.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Software Engineering
+Python development, application architecture, backend systems and automation.
+
+<sub>Разработка на Python, архитектура приложений, backend и автоматизация.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ IT Management
+Technology strategy, infrastructure planning, system ownership and engineering processes.
+
+<sub>IT-стратегия, планирование инфраструктуры, ответственность за системы и процессы.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Web Development
+Web applications, APIs, frontend/backend integration and product development.
+
+<sub>Веб-приложения, API, интеграция frontend/backend и разработка продуктов.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ DevOps & Infrastructure
+Linux, Docker, deployment, self-hosted services and monitoring.
+
+<sub>Linux, Docker, развёртывание, self-hosted-сервисы и мониторинг.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Computer Vision
+Image processing, visual analysis and 3D/computer-vision workflows.
+
+<sub>Обработка изображений, визуальный анализ и задачи компьютерного зрения и 3D.</sub>
+
+</td>
+</tr>
+</table>
+
+## TECHNOLOGY STACK
 
 <div align="center">
 
-**Languages**
+**LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,rust,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Rust, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=python,js,ts,rust,html,css&theme=dark" alt="Python JavaScript TypeScript Rust HTML CSS">
 
-**Infrastructure & Tools**
+**ENGINEERING TOOLKIT**
 
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,vscode&theme=dark" alt="Linux, Docker, Git, GitHub, Bash, VS Code">
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,vscode&theme=dark" alt="Linux Docker Git GitHub Bash VS Code">
 
 </div>
 
-> The icons represent technologies used across my work and repositories; they are not a claim of equal expertise in every tool.  
-> Иконки обозначают технологии, встречающиеся в моей работе и проектах, а не одинаковый уровень владения каждым инструментом.
+<details>
+<summary><b>Технологический профиль · Русский</b></summary>
 
-## `04` / Selected Projects · Избранные проекты
+Основные направления инструментального стека: Python и разработка ПО, JavaScript/TypeScript и веб-разработка, Rust, Linux, Docker, Git и инфраструктурная автоматизация.
 
-A few repositories from my GitHub. Open each project for its current scope, documentation, and implementation details.  
-Несколько проектов из моего GitHub. Актуальные возможности, документацию и детали реализации смотрите в самих репозиториях.
+Набор иконок показывает технологии, встречающиеся в проектах, а не заявляет одинаковую глубину владения каждым инструментом.
 
-| Repository | Direction |
-|---|---|
-| [**PrometeyShop**](https://github.com/kraa965/PrometeyShop) | Commerce / web project |
-| [**SpeechRecorderRS**](https://github.com/kraa965/SpeechRecorderRS) | Speech / audio software |
-| [**PartPicker**](https://github.com/kraa965/PartPicker) | Utility / product tool |
-| [**selfilesbrowser**](https://github.com/kraa965/selfilesbrowser) | Browser / web tooling |
+</details>
+
+## SELECTED PROJECTS
+
+A selection of public repositories visible on my GitHub profile.  
+*Подборка публичных репозиториев из моего профиля.*
+
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/kraa965/docx-viewer"><img src="./assets/projects/docx-viewer.svg" width="100%" alt="docx-viewer"></a>
+</td>
+<td width="50%">
+<a href="https://github.com/kraa965/pdf-viewer"><img src="./assets/projects/pdf-viewer.svg" width="100%" alt="pdf-viewer"></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/kraa965/Figna-Interior-Design"><img src="./assets/projects/figna-interior-design.svg" width="100%" alt="Figna Interior Design"></a>
+</td>
+<td width="50%">
+<a href="https://github.com/kraa965/Netology"><img src="./assets/projects/netology.svg" width="100%" alt="Netology"></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/kraa965/CityGame"><img src="./assets/projects/citygame.svg" width="100%" alt="CityGame"></a>
+</td>
+<td width="50%">
+<a href="https://github.com/kraa965/react-posts"><img src="./assets/projects/react-posts.svg" width="100%" alt="react-posts"></a>
+</td>
+</tr>
+</table>
+
+<sub>Project cards use repository names and language labels visible in the profile screenshot. Replace any project that is no longer public or representative. / Карточки основаны на названиях и языках публичных репозиториев со скриншота. При необходимости замени проекты на более сильные и актуальные.</sub>
+
+## GITHUB ACTIVITY
 
 <div align="center">
 
-[![PrometeyShop stars](https://img.shields.io/github/stars/kraa965/PrometeyShop?style=flat-square&color=12334A&label=PrometeyShop%20stars)](https://github.com/kraa965/PrometeyShop)
-[![SpeechRecorderRS stars](https://img.shields.io/github/stars/kraa965/SpeechRecorderRS?style=flat-square&color=12334A&label=SpeechRecorderRS%20stars)](https://github.com/kraa965/SpeechRecorderRS)
-[![PartPicker stars](https://img.shields.io/github/stars/kraa965/PartPicker?style=flat-square&color=12334A&label=PartPicker%20stars)](https://github.com/kraa965/PartPicker)
-[![selfilesbrowser stars](https://img.shields.io/github/stars/kraa965/selfilesbrowser?style=flat-square&color=12334A&label=selfilesbrowser%20stars)](https://github.com/kraa965/selfilesbrowser)
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics for kraa965">
+
+<img src="https://streak-stats.demolab.com?user=kraa965&theme=transparent&hide_border=true&ring=48D9FF&fire=48D9FF&currStreakLabel=48D9FF&sideLabels=B8C7D9&dates=71869D" width="100%" alt="GitHub contribution streak">
 
 </div>
 
-> **Curation note / Важно:** these four repositories are taken from the profile screenshot. Before publishing, keep only the strongest public projects and replace any card whose repository is private, archived, unfinished, or no longer representative.  
-> Эти четыре репозитория взяты со скриншота профиля. Перед публикацией оставь только лучшие публичные проекты; замени карточки приватных, архивных, незавершённых или уже неактуальных репозиториев.
-
-## `05` / GitHub Activity · Активность GitHub
+<details>
+<summary><b>Contribution activity · Активность и вклад</b></summary>
 
 <div align="center">
-
-<img src="./github-metrics.svg" alt="GitHub metrics for kraa965" width="100%">
-
-<img src="https://streak-stats.demolab.com?user=kraa965&theme=transparent&hide_border=true&ring=48D9FF&fire=48D9FF&currStreakLabel=48D9FF&sideLabels=B8C7D9&dates=71869D" alt="GitHub contribution streak" width="100%">
-
+<img src="https://raw.githubusercontent.com/kraa965/kraa965/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation">
 </div>
 
-## `06` / Contribution Flow · Карта активности
+</details>
+
+---
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kraa965/kraa965/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph snake animation" width="100%">
+### BUILD WITH PURPOSE. ENGINEER WITH PRECISION.
 
-</div>
+**WOLF 965**　/　IT LEAD · SOFTWARE · AI
 
-## `07` / Let's Connect · Контакты
+[![GitHub](https://img.shields.io/badge/Explore_my_GitHub-0B1725?style=for-the-badge&logo=github&logoColor=55DFFF)](https://github.com/kraa965)
 
-If you're working on an interesting engineering challenge, AI product, or software project, feel free to reach out through GitHub.  
-Если вы работаете над интересной инженерной задачей, AI-продуктом или программным проектом — буду рад общению через GitHub.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-kraa965-101827?style=for-the-badge&logo=github&logoColor=48D9FF)](https://github.com/kraa965)
-
-**WOLF 965**  
-*Think systematically. Build practically. Engineer continuously.*
+<sub>Open to meaningful engineering challenges and collaboration. / Открыт к интересным инженерным задачам и сотрудничеству.</sub>
 
 </div>
