@@ -96,21 +96,26 @@ def build_svg(repos, language_repos, language_bytes, total_stars, total_forks):
         '<circle cx="1050" cy="35" r="95" fill="#1D7994" opacity=".12" filter="url(#soft)"/>',
         '<text x="42" y="48" fill="#4DDCF7" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">WOLF 965 / ENGINEERING ANALYTICS</text>',
         '<text x="42" y="91" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">YOUR CODEBASE, BY THE NUMBERS</text>',
-        '<text x="42" y="119" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="13">Original public repositories · GitHub Languages API · automatically refreshed</text>',
+        '<text x="42" y="119" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="13">Owned repositories ? public + private ? GitHub Languages API</text>',
     ]
+    private_count = sum(1 for repo in repos if repo.get("private", False))
+    public_count = len(repos) - private_count
+
     cards = [
-        ("OWN REPOSITORIES", len(repos)),
+        ("ALL REPOSITORIES", len(repos)),
+        ("PRIVATE REPOSITORIES", private_count),
+        ("PUBLIC REPOSITORIES", public_count),
         ("STARS EARNED", total_stars),
         ("FORKS", total_forks),
         ("LANGUAGES FOUND", len(languages)),
     ]
-    card_w = 244
+    card_w = 163
     for i, (label, value) in enumerate(cards):
-        x = 42 + i * 260
+        x = 42 + i * 172
         parts.extend([
             f'<rect x="{x}" y="148" width="{card_w}" height="84" rx="13" fill="#10283A" stroke="#29465D"/>',
-            f'<text x="{x+17}" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">{esc(label)}</text>',
-            f'<text x="{x+17}" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">{value:,}</text>',
+            f'<text x="{x+12}" y="178" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="9" letter-spacing=".5">{esc(label)}</text>',
+            f'<text x="{x+12}" y="214" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">{value:,}</text>',
         ])
     # Repository count chart.
     parts.extend([
@@ -176,6 +181,12 @@ def main():
             "METRICS_TOKEN containing a classic PAT with public_repo access."
         )
     repos = get_repositories()
+    private_count = sum(1 for repo in repos if repo.get("private", False))
+    public_count = len(repos) - private_count
+    print(
+        f"Found {len(repos)} owned repositories: "
+        f"{public_count} public, {private_count} private."
+    )
     language_repos = {}
     language_bytes = {}
     stars = sum(int(r.get("stargazers_count", 0)) for r in repos)
