@@ -90,7 +90,6 @@ def build_svg(repos, language_repos, language_bytes, total_stars, total_forks):
             f'<text x="{x+18}" y="174" fill="#8FA8BC" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="1.2">{esc(label)}</text>',
             f'<text x="{x+18}" y="207" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">{value:,}</text>',
         ]
-    ]
     parts.append('<text x="42" y="267" fill="#F1F7FB" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Repositories using each language</text>')
     parts.append('<text x="1058" y="267" fill="#8FA8BC" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="11">COUNT · REPOSITORIES</text>')
     if not top:
